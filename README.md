@@ -50,6 +50,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [MinuteKit PDF Studio](https://minutekit.pages.dev/pdf-studio/) - Creates PDF handouts from typed notes locally in the browser without uploading document text or requiring an account.
 - [Motricialy Online PDF Editor](https://motricialy.com/tools/online-pdf-editor/) - Edits PDF text and images, annotates documents, fills forms, adds signatures, and organizes pages with browser-local processing.
 - [PDF Annotation](https://pdfannotation.app/) - Annotates, signs, fills forms, and marks up PDF files locally in the browser without requiring an account.
+- [PDFCraft](https://freewebapp.pages.dev/pdfcraft) - Merge, split, edit, convert, compress, sign, and OCR PDFs with 135+ tools that process files locally in the browser. `Free; no account.`
 - [PDFLime](https://www.pdflime.com/) - Offers client-side PDF merge, split, compression, conversion, text extraction, and watermark tools.
 - [PDFMatrix](https://pdfmatrix.dharshankumar.com/) - Provides a privacy-first PDF toolkit for merging, splitting, rotating, converting, and related document tasks.
 - [PriviFile](https://privifile.com/) - Handles common PDF and image workflows locally, including annotation, redaction, page organization, and metadata cleanup.
